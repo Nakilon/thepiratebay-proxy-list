@@ -29,16 +29,16 @@
 ## 🌍 Countries Blocking The Pirate Bay (2026)
 
 The Pirate Bay is actively blocked in **30+ countries** including:
-- 🇬🇧 United Kingdom (Court-ordered ISP blocks)
-- 🇺🇸 United States (ISP throttling & filtering)
 - 🇦🇺 Australia (Court-mandated blocks)
-- 🇩🇪 Germany (Copyright enforcement)
-- 🇫🇷 France (Hadopi law)
-- 🇮🇹 Italy (ISP filtering)
-- 🇮🇳 India (Intermittent blocks)
 - 🇨🇦 Canada (Legal filtering)
 - 🇨🇳 China (Great Firewall)
-- 🇷🇺 Russia (Government censorship)
+- 🇩🇪 Germany (Copyright enforcement)
+- 🇫🇷 France (Hadopi law)
+- 🇬🇧 United Kingdom (Court-ordered ISP blocks)
+- 🇮🇳 India (Intermittent blocks)
+- 🇮🇹 Italy (ISP filtering)
+- 🇷🇺 Russia (Court-ordered copyright enforcement)
+- 🇺🇸 United States (ISP throttling & filtering)
 - ...and 20+ more
 
 ---
